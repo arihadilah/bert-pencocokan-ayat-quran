@@ -1,4 +1,4 @@
-🕌 ANALISIS ALGORITMA BERT UNTUK PENCOCOKAN AYAT AL QURAN BERDASARKAN UNGKAPAN PERASAAN PENGGUNA
+## 🕌 ANALISIS ALGORITMA BERT UNTUK PENCOCOKAN AYAT AL QURAN BERDASARKAN UNGKAPAN PERASAAN PENGGUNA
 
 Sistem ini dikembangkan sebagai bagian dari penelitian tugas akhir berjudul
 **“Implementasi Algoritma BERT untuk Pencocokan Ayat Al-Qur’an Berdasarkan Ungkapan Perasaan Pengguna”**
